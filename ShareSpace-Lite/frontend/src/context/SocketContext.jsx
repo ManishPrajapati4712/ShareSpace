@@ -22,7 +22,7 @@ export const SocketProvider = ({ children }) => {
       };
       fetchNotifications();
 
-      const newSocket = io('http://localhost:5000');
+      const newSocket = io('https://sharespace-0zvo.onrender.com');
       setSocket(newSocket);
 
       // Join a personal room to receive direct notifications
